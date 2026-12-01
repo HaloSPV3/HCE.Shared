@@ -2,7 +2,7 @@ name: Release
 on:
   workflow_dispatch:
   push:
-    branches: [main, develop, 3.x]
+    branches: [main, develop]
 
 jobs:
   npm-checks:

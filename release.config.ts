@@ -52,7 +52,6 @@ const config: Omit<Omit<typeof baseConfig, 'branches'>, 'plugins'> & {
   ...baseConfig,
   branches: [
     ...baseConfig.branches,
-    { name: '3.x', prerelease: 'beta' } satisfies BranchSpec,
   ],
   plugins: [
     ...baseConfig.plugins,
