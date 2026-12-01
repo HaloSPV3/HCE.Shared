@@ -6,7 +6,7 @@ on:
 
 jobs:
   npm-checks:
-    uses: ./.github/workflows/npm-ci-and-pack.yml
+    uses: ./.github/workflows/ci.yml
     permissions:
       id-token: write # to enable use of OIDC for npm provenance; Upload coverage reports to Codecov
       packages: write # required for pushing dummy packages in test suite
