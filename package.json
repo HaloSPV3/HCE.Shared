@@ -194,10 +194,10 @@
     "./*": "./*"
   },
   "types": "./mjs/index.d.mts",
-  "packageManager": "yarn@4.19.0+sha512.2cb9e5a36f7f11f2bc6ff444830d87368d419e0d83b6a0fb6077d3e6fed0f476c9514dff4ba4d84b049bd34ef32954e550f264ad2fbbfebcba6c89e869530bba",
+  "packageManager": "yarn@6.0.0-rc.23",
   "resolutions": {
-    "@semantic-release/release-notes-generator@npm:^14.1.0": "npm:@semantic-release/release-notes-generator@15.0.0-beta.4",
-    "import-from-esm@npm:^2.0.0": "patch:import-from-esm@npm%3A2.0.0#~/.yarn/patches/import-from-esm-npm-2.0.0-8866147795.patch"
+    "@semantic-release/release-notes-generator@^14.1.0": "@semantic-release/release-notes-generator@15.0.0-beta.4",
+    "import-from-esm@^2.0.0": "patch:import-from-esm@npm%3A2.0.0#~/.yarn/patches/import-from-esm-npm-2.0.0-8866147795.patch"
   },
   "allowScripts": {
     "@bintoss/semantic-release-npm-multiple": false,

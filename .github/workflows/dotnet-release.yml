@@ -18,7 +18,7 @@ jobs:
     name: CI # run test.yml. If it fails, this job fails.
     uses: ./.github/workflows/dotnet-ci.yml
   release:
-    needs: [ ci ] # start 'release' if 'ci' completes successfully
+    needs: [ci] # start 'release' if 'ci' completes successfully
     runs-on: ubuntu-latest
     permissions:
       contents: write # to be able to publish a GitHub release
@@ -32,18 +32,13 @@ jobs:
           fetch-depth: 0 # Required by GitVersion, Semantic Release
           submodules: recursive
 
-      - run: corepack enable # enable corepack before setup-node
+      - name: Setup Yarn
+        uses: yarnpkg/setup-action@main
       - name: Setup Node
         uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
-      - run: corepack enable # enable corepack AFTER setup-node
-      - name: Setup Node Cache
-        uses: actions/setup-node@v7
-        with:
-          node-version-file: .nvmrc
           cache: yarn
-      - run: corepack enable # Assure it's enabled
 
       - uses: actions/setup-dotnet@v6.1.0
         with:
