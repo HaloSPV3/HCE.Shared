@@ -1,3 +1,9 @@
+## [4.1.0](https://github.com/HaloSPV3/HCE.Shared/compare/v4.0.0...v4.1.0) (2026-12-02)
+
+### Features
+
+* **eslint:** ignore `.tsout/` ([d04ff71](https://github.com/HaloSPV3/HCE.Shared/commit/d04ff717f8f89ee82a9a5f02593827095768ab37))
+
 ## [4.0.0](https://github.com/HaloSPV3/HCE.Shared/compare/v3.14.5...v4.0.0) (2026-11-28)
 
 ### ⚠ BREAKING CHANGES
