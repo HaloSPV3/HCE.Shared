@@ -54,7 +54,7 @@ jobs:
       # Waiting for https://github.com/yarnpkg/berry/issues/6487
       # - run: yarn npm audit signatures
       - run: yarn exec commitlint -l
-      - run: yarn pack
+      - run: yarn attw
       - run: yarn type
       - run: yarn lint
       - name: yarn test:cacheSampleProjects

@@ -46,6 +46,7 @@
   },
   "script-shell": "sh",
   "scripts": {
+    "attw": "yarn pack && attw --profile 'esm-only' -P ./package.tgz",
     "build": "tsdown",
     "build:clean": "yarn clean-build",
     "check": "yarn type && yarn lint && yarn test",
@@ -57,7 +58,6 @@
     "lint:check": "eslint --cache .",
     "eslint-inspector": "eslint --inspect-config",
     "prepack": "yarn clean && yarn build",
-    "postpack": "attw --profile 'esm-only' -P ./package.tgz",
     "semantic-release": "yarn pack && semantic-release",
     "test:only": "node --trace-deprecation --trace-warnings --test --experimental-test-coverage --enable-source-maps --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=lcov.txt --test-reporter=junit --test-reporter-destination=junit.xml",
     "test": "yarn build && yarn test:cacheSampleProjects && yarn test:only",
