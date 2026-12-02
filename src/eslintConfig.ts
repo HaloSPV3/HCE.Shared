@@ -10,6 +10,7 @@ import tseslint from 'typescript-eslint';
 // https://www.google.com/search?q=javascript+recurse+through+object+and+remove+undefined+properties
 
 const globalIgnores: ReturnType<typeof setGlobalIgnores> = setGlobalIgnores([
+  '.tsout/**/*',
   '_tsout/**/*',
   '_tsout/*',
   '_tsout/',
