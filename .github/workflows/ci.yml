@@ -46,8 +46,8 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
-          cache: yarn
-          cache-dependency-path: yarn.lock
+          # cache: yarn
+          # cache-dependency-path: yarn.lock
 
       - uses: actions/setup-dotnet@v6.1.0
 
