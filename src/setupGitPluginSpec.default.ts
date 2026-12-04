@@ -8,7 +8,7 @@ To use, assign or create an object with the same (but mutable) properties and de
 @satisfies { GitOptions }
 */
 export const DefaultOptions: {
-  readonly assets: ['README.md', 'CHANGELOG.md', 'package.json', 'package-lock.json', 'npm-shrinkwrap.json'];
+  readonly assets: ['README.md', 'CHANGELOG.md', 'package.json', 'package-lock.json', 'npm-shrinkwrap.json', 'yarn.lock'];
   readonly message: 'chore(release): ${nextRelease.version} [skip ci]\n\n${nextRelease.notes}';
 } = {
   assets: [
@@ -17,6 +17,7 @@ export const DefaultOptions: {
     'package.json',
     'package-lock.json',
     'npm-shrinkwrap.json',
+    'yarn.lock',
   ],
   message:
     'chore(release): ${nextRelease.version} [skip ci]\n\n${nextRelease.notes}',
