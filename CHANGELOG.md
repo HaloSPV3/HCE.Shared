@@ -1,3 +1,9 @@
+## [4.2.0](https://github.com/HaloSPV3/HCE.Shared/compare/v4.1.0...v4.2.0) (2026-12-04)
+
+### Features
+
+* **semanticRelease:** commit yarn.lock in release commits created by `@semantic-release/git` ([98f9218](https://github.com/HaloSPV3/HCE.Shared/commit/98f9218f4f63f505a89131d676d7f1187fb76d32))
+
 ## [4.1.0](https://github.com/HaloSPV3/HCE.Shared/compare/v4.0.0...v4.1.0) (2026-12-02)
 
 ### Features
