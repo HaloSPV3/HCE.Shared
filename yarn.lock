@@ -716,7 +716,7 @@
       "checksum": null,
       "resolution": {
         "resolution": "@halospv3/hce.shared-config@workspace:@halospv3/hce.shared-config",
-        "version": "4.0.0",
+        "version": "4.1.0",
         "dependencies": {
           "@arethetypeswrong/cli": "^0.18.5",
           "@arethetypeswrong/core": "^0.18.5",
