@@ -123,7 +123,7 @@
     "eslint": "^10.15.0",
     "eslint-plugin-jsdoc": "^65.5.5",
     "eslint-plugin-publint": "patch:eslint-plugin-publint@npm%3A0.5.2#~/.yarn/patches/eslint-plugin-publint-npm-0.5.2-3374d6c1c2.patch",
-    "eslint-plugin-unicorn": "^80.0.0",
+    "eslint-plugin-unicorn": "^81.0.0",
     "husky": "^9.1.7",
     "jiti": "^2.7.0",
     "publint": "^0.3.25",
